@@ -1,0 +1,103 @@
+body{
+    background-color: hsl(225, 100%, 94%);
+    background-image: url("image/pattern-background-desktop.svg");
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: 100% 50%;
+}
+.container{
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    margin: 10% auto;
+    border-radius: 15px;
+    background-color: hsl(0, 0%, 96%);
+    text-align: center;
+    box-shadow: 10px 10px 10px hsl(225, 100%, 94%);
+}
+
+.img{
+    width: 100%;
+    border-radius: 15px 15px 0 0;
+}
+h1,p{
+    width: 70%;
+    margin: 20px auto
+}
+h1{
+    color: hsl(223, 47%, 23%);
+}
+p{
+    color: hsl(224, 23%, 55%)
+}
+.plan{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: hsl(225, 100%, 94%);
+    width: 70%;
+    border-radius: 10px;
+    align-self: center;
+}
+.plan .img{
+    width: 40px;
+    height: 40px;
+}
+.plank p{
+    margin: 10px 15px 10px 15px;
+    width: 100%;
+}
+.plank p:first-of-type{
+    color: hsl(223, 47%, 23%);
+}
+a{
+    color: hsl(245, 75%, 52%);
+    margin-left: auto;
+    margin-right: 10px;
+    text-decoration: underline;
+}
+a:hover{
+    cursor: pointer;
+    color: hsl(224, 23%, 55%);
+}
+button{
+    width: 70%;
+    background-color: hsl(245, 75%, 52%);
+    border: none;
+    align-self: center;
+    padding: 15px 10px;
+    margin: 30px auto 10px;
+    border-radius: 10px;
+    color: hsl(225, 100%, 98%);
+}
+button:hover{
+    cursor: pointer;
+    background-color: hsl(224, 23%, 55%);
+}
+.container p:hover:last-of-type{
+    cursor: pointer;
+    color: hsl(223, 47%, 23%);
+}
+
+@media(max-width: 800px){
+    body{
+        background-image: url("image/pattern-background-mobile.svg");
+        background-size: 100% 30%;
+    }
+    .container{
+        width: 80%;
+    }
+}
+
+@media(max-width: 500px){
+    .container{
+        width: 95%;
+    }
+}
+
+@media(min-width: 1400px){
+    .container{
+        font-size: 24px;
+        width: 40%
+    }
+}
